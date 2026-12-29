@@ -1,0 +1,4 @@
+# Situs statis: index.html di folder utama langsung tayang, tanpa proses build.
+[build]
+  publish = "."
+  command = ""
